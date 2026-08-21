@@ -1,3 +1,5 @@
+
+
 # react-nestjs-full-web-app
 
 ## Description
@@ -7,6 +9,7 @@ Full Web App React + Vite + Tailwind, Nestjs + TRPC + Prisma(SQLite) and Docker 
 ## Installation
 
 ```bash
+# Requires Node.js >= 18 and pnpm >= 8.6.1
 pnpm install
 ```
 
